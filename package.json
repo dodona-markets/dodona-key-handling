@@ -1,0 +1,29 @@
+{
+  "name": "dodona-key-handling",
+  "version": "1.0.0",
+  "description": "Your Kalshi API key is signed in your browser and never sent to our servers — only the signature is forwarded through a key-blind proxy. This is the exact code Dodona runs; verify it yourself.",
+  "license": "MIT",
+  "author": "Dodona",
+  "homepage": "https://dodonamarkets.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dodona-markets/dodona-key-handling.git"
+  },
+  "private": false,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
